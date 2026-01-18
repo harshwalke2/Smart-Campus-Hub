@@ -1,0 +1,137 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/white">
+
+    <!-- Header Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Post a Notice"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Name Label -->
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Name:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/tvTitle"/>
+
+    <!-- Name Input -->
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Enter your name"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:background="@drawable/edittext_border"
+        android:layout_below="@id/tvName"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Notice Subject Label -->
+    <TextView
+        android:id="@+id/tvNoticeSubject"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Subject:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/etName"/>
+
+    <!-- Notice Subject Picker (Dropdown - Spinner) -->
+    <Spinner
+        android:id="@+id/spinnerSubject"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_below="@id/tvNoticeSubject"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edittext_border"/>
+
+    <!-- Contact Details Label -->
+    <TextView
+        android:id="@+id/tvContactDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contact Details:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/spinnerSubject"/> <!-- Corrected reference -->
+
+    <!-- Contact Details Input -->
+    <EditText
+        android:id="@+id/etContactDetails"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Enter your contact details"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:background="@drawable/edittext_border"
+        android:layout_below="@id/tvContactDetails"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Notice Details Label -->
+    <TextView
+        android:id="@+id/tvNoticeDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notice Details:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/etContactDetails"/>
+
+    <!-- Notice Details Input -->
+    <EditText
+        android:id="@+id/etNoticeDetails"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Enter detailed notice description"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:background="@drawable/edittext_border"
+        android:layout_below="@id/tvNoticeDetails"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Image Picker Button -->
+    <Button
+        android:id="@+id/btnImagePicker"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Pick Image"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_style"
+        android:layout_below="@id/etNoticeDetails"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Submit Notice Button -->
+    <Button
+        android:id="@+id/btnSubmitNotice"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Submit Notice"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_style"
+        android:layout_below="@id/btnImagePicker"
+        android:layout_marginTop="20dp"/>
+
+</RelativeLayout>

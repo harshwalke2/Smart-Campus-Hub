@@ -1,0 +1,128 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/white">
+
+    <!-- Header Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Post a Notice"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Notice Subject Label -->
+    <TextView
+        android:id="@+id/tvNoticeSubject"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notice Subject:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/tvTitle"/>
+
+    <!-- Notice Subject Input (Bordered) -->
+    <EditText
+        android:id="@+id/etNoticeSubject"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Enter subject of the notice"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:background="@drawable/edittext_border"
+        android:layout_below="@id/tvNoticeSubject"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Notice Details Label -->
+    <TextView
+        android:id="@+id/tvNoticeDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notice Details:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/etNoticeSubject"/>
+
+    <!-- Notice Details Input (Bordered) -->
+    <EditText
+        android:id="@+id/etNoticeDetails"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Enter detailed notice description"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:background="@drawable/edittext_border"
+        android:layout_below="@id/tvNoticeDetails"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Image Picker Button -->
+    <Button
+        android:id="@+id/btnNoticeImagePicker"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Pick Image"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_style"
+        android:layout_below="@id/etNoticeDetails"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Notice Date Label -->
+    <TextView
+        android:id="@+id/tvNoticeDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notice Date:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/btnNoticeImagePicker"/>
+
+    <!-- Notice Date Picker (Bordered) -->
+    <EditText
+        android:id="@+id/etNoticeDate"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Select Date"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:background="@drawable/edittext_border"
+        android:focusable="false"
+        android:layout_below="@id/tvNoticeDate"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Submit Notice Button -->
+    <Button
+        android:id="@+id/btnSubmitNotice"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Submit Notice"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_style"
+        android:layout_below="@id/etNoticeDate"
+        android:layout_marginTop="20dp"/>
+
+    <!-- View Previous Notices Button -->
+    <Button
+        android:id="@+id/btnViewNotices"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="View Previous Notices"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_style"
+        android:layout_below="@id/btnSubmitNotice"
+        android:layout_marginTop="10dp"/>
+</RelativeLayout>

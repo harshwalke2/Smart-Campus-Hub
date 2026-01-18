@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "900908618098",
+    "firebase_url": "https://smartcampushub-4df50-default-rtdb.firebaseio.com",
+    "project_id": "smartcampushub-4df50",
+    "storage_bucket": "smartcampushub-4df50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900908618098:android:53e7b158b9bd21879e0deb",
+        "android_client_info": {
+          "package_name": "com.example.smartcampushub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXsEaYR4VWUGkBx1900UPZAyqBCf8ZaIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900908618098:android:6c03d1a5166ad6de9e0deb",
+        "android_client_info": {
+          "package_name": "com.prathamesh.smartsrcoes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXsEaYR4VWUGkBx1900UPZAyqBCf8ZaIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

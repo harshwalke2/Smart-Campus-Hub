@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gray">#7A7474</color>
+    <color name="blue">#0A6F83</color>
+    <color name="green">#17AA70</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lavender">#8692f7</color>
+    <color name="background">#F5F5F5</color> <!-- Light Gray Background -->
+    <color name="cardBackground">#FFFFFF</color> <!-- White Cards -->
+    <color name="textPrimary">#333333</color> <!-- Dark Gray Text -->
+    <color name="toolbarColor">#3F51B5</color>
+    <color name="colorPrimary">#54F2FC</color>
+    <color name="colorPrimaryDark">#36AAFF</color>
+    <color name="colorAccent">#B8FB</color>
+    <color name="buttonBgColor">#54DEFC</color>
+    <color name="Background">#E3F2FD</color>
+    <color name="buttontextColor">#808080</color>
+</resources>
